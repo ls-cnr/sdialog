@@ -10,6 +10,8 @@ docs/_build
 docs/about/changelog.rst
 docs/about/contributing.rst
 
+venv/
+
 #audio
 dscaper_data/
 *.wav
