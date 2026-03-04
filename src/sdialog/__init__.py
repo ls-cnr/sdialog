@@ -1122,3 +1122,6 @@ class Instruction(BaseModel):
     """
     text: str = None
     events: Optional[Union[Event, List[Event]]] = None  # extra events
+
+
+from .rag_agent import RAGAgent
